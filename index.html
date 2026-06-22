@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTOMESES</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+   
+</body>
+</html>
+<body>
+
+
+<header>
+    <h1>Autos Deportivos</h1>
+    <p>Velocidad, lujo y potencia</p>
+</header>
+<div class="alite">
+    <div class="alite-brack">
+
+
+    </div>
+</div>
+
+
+<nav>
+    <a href="#ferrari">Ferrari</a>
+    <a href="#lamborghini">Lamborghini</a>
+    <a href="#porsche">Porsche</a>
+    <a href="#bugatti">Bugatti</a>
+    <a href="#mclaren">Mclaren</a>
+    <a href="#astonmortin">Aston Martin</a>
+    <a href="#koenigsegg">Koenigsegg</a>
+    <a href="#audiR8">Audi R8</a>
+    <a href="#tesla">Tesla</a>
+    <a href="#pagani">Pagani</a>
+    <a href="carrito.html" style="color:red;font-size:20px;">Ir al carrito 🛒</a>
+</nav>
+
+
+<section id="ferrari">
+    <div class="car">
+        <h2>Ferrari</h2>
+        <p>Marca italiana famosa por sus autos rápidos y elegantes.</p>
+        <img src="img/ferraris.png" alt="" width="200">
+        <p>Precio: $150000</p>
+        <button onclick="agregar('Ferrari',150000)">Agregar</button>
+    </div>
+</section>
+
+
+<section id="lamborghini">
+    <div class="car">
+        <h2>Lamborghini</h2>
+        <p>Diseño agresivo y motores extremadamente potentes.</p>
+        <img src="img/Lamborghini.png" alt="" width="200">
+        <p>Precio: $200000</p>
+        <button onclick="agregar('Lamborghini',200000)">Agregar</button>
+    </div>
+</section>
+
+
+<section id="porsche">
+    <div class="car">
+        <h2>Porsche</h2>
+        <p>Combinación perfecta entre rendimiento y confort.</p>
+        <img src="img/poorsche.png" alt="" width="200">
+        <p>Precio: $120000</p>
+        <button onclick="agregar('Porsche',120000)">Agregar</button>
+    </div>
+</section>
+
+
+<section id="bugatti">
+    <div class="car">
+        <h2>Bugatti</h2>
+        <p>Autos de lujo con velocidades extremas y tecnología avanzada.</p>
+        <img src="img/bugatti.jpg" alt="" width="200">
+        <p>Precio: $300000</p>
+        <button onclick="agregar('Bugatti',300000)">Agregar</button>
+    </div>
+</section>
+
+
+<section id="mclaren">
+    <div class="car">
+        <h2>McLaren</h2>
+        <p>Innovación británica con enfoque en rendimiento y aerodinámica.</p>
+        <img src="img/mclaren.jpg" alt="" width="200">
+        <p>Precio: $180000</p>
+        <button onclick="agregar('McLaren',180000)">Agregar</button>
+    </div>
+</section>
+
+
+<section id="astonmartin">
+    <div class="car">
+        <h2>Aston Martin</h2>
+        <p>Elegancia británica con alto rendimiento.</p>
+        <img src="img/astonmartin.png" alt="" width="200">
+        <p>Precio: $170000</p>
+        <button onclick="agregar('Aston Martin',170000)">Agregar</button>
+    </div>
+</section>
+
+
+<section id="koenigsegg">
+    <div class="car">
+        <h2>Koenigsegg</h2>
+        <p>Hiperdeportivos suecos extremadamente rápidos.</p>
+        <img src="img/koenigsegg.png" alt="" width="200">
+        <p>Precio: $350000</p>
+        <button onclick="agregar('Koenigsegg',350000)">Agregar</button>
+    </div>
+</section>
+
+
+<section id="audi">
+    <div class="car">
+        <h2>Audi R8</h2>
+        <p>Deportivo alemán con gran equilibrio y potencia.</p>
+        <img src="img/audi.png" alt="" width="200">
+        <p>Precio: $140000</p>
+        <button onclick="agregar('Audi R8',140000)">Agregar</button>
+    </div>
+</section>
+<section id="tesla">
+    <div class="car">
+        <h2>Tesla</h2>
+        <p>Autos eléctricos con tecnología avanzada.</p>
+        <img src="img/tesla1.png" alt="" width="200">
+        <p>Precio: $90000</p>
+        <button onclick="agregar('Tesla',90000)">Agregar</button>
+    </div>
+</section>
+
+
+<section id="pagani">
+    <div class="car">
+        <h2>Pagani</h2>
+        <p>Arte sobre ruedas con ingeniería de lujo.</p>
+        <img src="img/pagani.png" alt="" width="200">
+        <p>Precio: $400000</p>
+        <button onclick="agregar('Pagani',400000)">Agregar</button>
+    </div>
+</section>
+
+
+<script>
+function agregar(nombre, precio){
+    let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+    carrito.push({nombre, precio});
+    localStorage.setItem('carrito', JSON.stringify(carrito));
+    alert('Agregado al carrito');
+}
+</script>
+
+
+
+
+
+
+
+
+<footer>
+    <p>© 2026 Autos Deportivos</p>
+</footer>
+
+
+</body>
+</html>
